@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyGoal | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <h1>StudyGoal</h1>
+        <nav>
+          <span>Welcome, Student</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="goal-input-section">
+        <h2>Add a New Goal</h2>
+        <form id="goal-form">
+          <div class="form-group">
+            <label for="goal-title">Goal Title</label>
+            <input
+              type="text"
+              id="goal-title"
+              placeholder="e.g., Complete Data Structures Assignment"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="goal-subject">Subject</label>
+              <input
+                type="text"
+                id="goal-subject"
+                placeholder="e.g., Computer Science"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="goal-deadline">Deadline</label>
+              <input type="date" id="goal-deadline" required />
+            </div>
+          </div>
+          <button type="submit" class="btn-primary">Create Goal</button>
+        </form>
+      </section>
+
+      <section class="goal-list-section">
+        <h2>Current Goals</h2>
+        <div id="goals-container" class="goals-grid"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
